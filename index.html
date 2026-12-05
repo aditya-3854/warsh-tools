@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WARSH TOOLS — fast, free browser-based PDF, image, text and developer utilities.">
+  <meta name="theme-color" content="#080a12">
+  <title>WARSH TOOLS — Free Online Tools</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">W</span><span>WARSH<span class="brand-light">TOOLS</span></span></a>
+    <nav class="nav-links"><a href="#tools">Explore tools</a><a href="#services">Services</a><a href="#about">About</a><a href="blog.html">Blog</a></nav>
+    <div class="top-actions"><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button><a class="nav-cta" href="#tools">Get started <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY DIGITAL TOOLKIT</div>
+        <h1>Work smarter.<br><span class="gradient-text">Create faster.</span></h1>
+        <p class="hero-description">A growing collection of simple, powerful tools for your files, images, text and code. Free to use, right in your browser.</p>
+        <div class="hero-search">
+          <span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="What do you want to do today?" autocomplete="off"><kbd>↵</kbd>
+        </div>
+        <div class="hero-meta"><span><i class="dot green"></i> No account needed</span><span>✦ Browser-first processing</span><span>↗ Built for everyone</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of digital tools">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><div class="core-logo">W</div><span>TOOLS<br>FOR YOUR FLOW</span></div>
+        <div class="float-card card-pdf"><b>PDF</b><span>Convert & edit</span></div>
+        <div class="float-card card-img"><b>▧</b><span>Image studio</span></div>
+        <div class="float-card card-code"><b>{ }</b><span>Developer kit</span></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div><strong>20</strong><span>Useful tools</span></div><div><strong>05</strong><span>Categories</span></div><div><strong>0</strong><span>Sign-up steps</span></div><div><strong>100%</strong><span>Easy to use</span></div></section>
+
+    <section class="section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">THE TOOLBOX</div><h2>Find the right <span class="gradient-text">tool.</span></h2><p>Pick a category and get things done in seconds.</p></div><div class="tool-count"><span id="visibleCount">20</span> tools available</div></div>
+      <div class="category-tabs" id="categoryTabs">
+        <button class="category-tab active" data-category="all">✦ All tools</button>
+        <button class="category-tab" data-category="pdf">▤ PDF tools</button>
+        <button class="category-tab" data-category="image">▧ Image tools</button>
+        <button class="category-tab" data-category="text">T Text tools</button>
+        <button class="category-tab" data-category="developer">{ } Developer</button>
+        <button class="category-tab" data-category="utility">⚙ Utilities</button>
+      </div>
+      <div class="tools-grid" id="toolsGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No tools found</h3><p>Try another search or category.</p></div>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div class="feature-icon">✦</div><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Your files stay <span class="gradient-text">in your hands.</span></h2><p>Many WARSH TOOLS features process content locally in your browser. That means selected text and images don't need to be uploaded to a server for those tasks. PDF tools use browser libraries loaded from trusted CDNs.</p></div>
+      <div class="feature-points"><span>✓ No account required</span><span>✓ Mobile-friendly layout</span><span>✓ Clear, focused tools</span></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading"><div><div class="eyebrow">NEED SOMETHING CUSTOM?</div><h2>Let's build your <span class="gradient-text">next idea.</span></h2><p>WARSH TOOLS also showcases web design and development services.</p></div></div>
+      <div class="services-grid">
+        <article class="service-card"><div class="service-symbol">⌘</div><h3>Portfolio websites</h3><p>Personal websites to present your work, skills and projects.</p></article>
+        <article class="service-card"><div class="service-symbol">▣</div><h3>Business websites</h3><p>Clean, responsive websites for small businesses and creators.</p></article>
+        <article class="service-card"><div class="service-symbol">✧</div><h3>Landing pages</h3><p>Focused pages for products, events and new ideas.</p></article>
+      </div>
+      <a class="outline-link" href="mailto:hello@warshtools.example?subject=Website%20project%20enquiry">Discuss a project <span>↗</span></a>
+      <p class="small-note">Replace the example email address with a contact address you control before publishing.</p>
+    </section>
+
+    <section class="bottom-cta"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Make your next task <span class="gradient-text">a little easier.</span></h2></div><a class="nav-cta" href="#tools">Explore all tools ↗</a></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">W</span><span>WARSH<span class="brand-light">TOOLS</span></span></a><p>Useful tools. Less busywork.</p><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><small>© <span id="year"></span> WARSH TOOLS. Built with care.</small></footer>
+
+  <div class="tool-modal hidden" id="toolModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel"><div class="modal-top"><div><span class="modal-category" id="modalCategory">TOOL</span><h2 id="modalTitle">Tool name</h2><p id="modalDescription"></p></div><button class="close-modal" id="closeModal" aria-label="Close">×</button></div><div class="tool-workspace" id="toolWorkspace"></div><div class="modal-footer"><span id="toolStatus">Ready to use</span><button class="text-button" id="resetTool">Reset tool</button></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

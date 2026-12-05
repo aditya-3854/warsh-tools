@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/blog.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/privacy.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/terms.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/word.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/case.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/spaces.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/duplicates.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/slug.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/json.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/base64.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/url.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/html.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/qr.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/password.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/imgcompress.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/imgresize.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/imgcrop.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/jpgpng.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/pngjpg.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/imgpdf.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/pdfmerge.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/pdfsplit.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/tools/pdftoimg.html</loc></url>
+</urlset>
